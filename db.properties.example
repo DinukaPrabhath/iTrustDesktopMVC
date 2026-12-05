@@ -1,0 +1,5 @@
+# Copy to db.properties (next to the running app) and edit. db.properties is git-ignored.
+# Any key can also be set via env var, e.g. ITRUST_DB_PASSWORD.
+db.url=jdbc:mysql://localhost:3306/itrust_db
+db.user=root
+db.password=
